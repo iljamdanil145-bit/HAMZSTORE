@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    padding: 30px 0;
+    background: #000;
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+h1 {
+    color: #00f0ff;
+    text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.tagline {
+    color: #ccc;
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.product {
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #00f0ff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 0 15px #00f0ff;
+}
+
+.order-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #00f0ff;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #00f0ff;
+    transition: 0.2s ease;
+}
+
+.order-btn:hover {
+    background: #00c0cc;
+    box-shadow: 0 0 15px #00f0ff, 0 0 30px #00f0ff;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 10px 0;
+    font-size: 0.9em;
+    color: #666;
+}
